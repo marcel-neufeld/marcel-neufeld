@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Marcel 👋
 
-<!--
-**marcel-neufeld/marcel-neufeld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business meets AI. I work in Global Performance Management at Schüco and study
+International Business Management (M.A.) at HSBI – DAAD scholar in Japan 2027.
 
-Here are some ideas to get you started:
+## What I'm into
+- 🤖 AI agents & Claude Code – automating real business workflows
+- 🐍 Python for data analysis and reporting automation
+- 🏭 Digital transformation & AI efficiency in companies
+- 📊 Power BI & data storytelling for management decisions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I've done on the business side
+- Built sales planning and KPI reporting templates used at management level
+- Automated reporting with Power BI and generative AI: from 1–2 weeks to a few hours
+- Applied NLP-based text classification to sales analytics
+
+## Currently building
+Small projects on AI agents and reporting automation – all with sample data.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/marcel-neufeld)
